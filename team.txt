@@ -1,4 +1,4 @@
 i
 project: oss-hw2-2112
 owner: yuyewon
-status: draft
+status: main-yuyewon
